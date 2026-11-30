@@ -1,0 +1,50 @@
+---
+description: Git 提交说明用中文 + Conventional Commits 前缀
+alwaysApply: true
+---
+
+# Git 提交说明
+
+用户要求提交（commit）时遵循：
+
+## 格式
+
+```text
+<type>: <中文摘要>
+
+[可选中文正文]
+```
+
+- **第一行（subject）**：必须有 Conventional Commits 前缀 + 中文摘要。
+- **正文**：用中文补充 why / 影响面；可省略。
+
+## type 前缀（常用）
+
+| type | 用途 |
+|------|------|
+| `feat` | 新功能 |
+| `fix` | 缺陷修复 |
+| `docs` | 文档 |
+| `style` | 格式/样式（不影响逻辑） |
+| `refactor` | 重构（非功能/非修复） |
+| `perf` | 性能 |
+| `test` | 测试 |
+| `chore` | 杂项/工具/依赖/目录整理等 |
+| `ci` | CI 配置 |
+| `build` | 构建相关 |
+
+示例：
+
+```text
+feat: 日复盘快照改存到 data/reviews
+
+兼容迁移旧版 data/*.json；示例复盘文件不再入库。
+```
+
+## 写法注意
+
+1. subject 简洁、说清改动意图。
+2. 写 message 时避免依赖会被 alias 的 `cat`（如 `cat=bat`）。优先：
+   - `git commit -m "feat: 中文摘要" -m "中文正文"`
+   - 或 `git commit -m "$(/bin/cat <<'EOF' ... EOF)"`
+3. 仅在用户明确要求时 commit；push 仍需用户明确要求。
