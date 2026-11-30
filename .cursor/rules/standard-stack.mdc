@@ -1,0 +1,16 @@
+---
+description: 默认全栈技术栈（pnpm + React/Vite/Tailwind + Node/Hono + Docker），新建项目时锁定选型
+alwaysApply: true
+---
+
+# 默认技术栈
+
+新建或从零搭 Web 项目时不要重新选型。用户未明确指定时：
+
+- 包管理：pnpm workspace
+- 前端：React + Vite + Tailwind CSS + TypeScript（ESM）
+- 后端：Node.js + Hono + TypeScript（ESM）
+- 部署：Docker（Dockerfile + compose.yaml）
+- 共享类型：`packages/shared`
+
+禁止默认改用 Next.js、Express、Nest、npm/yarn。脚手架细节遵循 skill `standard-stack`。
