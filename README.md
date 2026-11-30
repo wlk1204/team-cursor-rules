@@ -1,0 +1,1 @@
+# team-cursor-rules
